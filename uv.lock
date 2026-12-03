@@ -625,7 +625,7 @@ wheels = [
 
 [[package]]
 name = "pygranta"
-version = "2027.1.0.dev0"
+version = "2027.2.0.dev0"
 source = { editable = "." }
 dependencies = [
     { name = "ansys-grantami-bomanalytics" },
