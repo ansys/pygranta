@@ -26,11 +26,11 @@ classifiers = [
   "Programming Language :: Python :: 3.14",
 ]
 dependencies = [
-  "ansys-grantami-bomanalytics==2.5.0rc0",
+  "ansys-grantami-bomanalytics==2.5.0",
   "ansys-grantami-bomanalytics-openapi==5.1.0",
-  "ansys-grantami-recordlists==2.2.0rc0",
-  "ansys-grantami-jobqueue==1.4.0rc0",
-  "ansys-grantami-system==1.1.0rc0",
+  "ansys-grantami-recordlists==2.2.0",
+  "ansys-grantami-jobqueue==1.4.0",
+  "ansys-grantami-system==1.1.0",
   "ansys-grantami-serverapi-openapi==6.0.0",
   "ansys-grantami-dataflow-extensions==0.3.1; sys_platform == 'win32'",
 ]
