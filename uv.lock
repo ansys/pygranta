@@ -25,7 +25,7 @@ wheels = [
 
 [[package]]
 name = "ansys-grantami-bomanalytics"
-version = "2.5.0rc0"
+version = "2.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ansys-grantami-bomanalytics-openapi" },
@@ -33,9 +33,9 @@ dependencies = [
     { name = "defusedxml" },
     { name = "xmlschema" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f6/d8/4de504712607e66868ae3584d4301f4509feb4adc605448d93660d07f9c0/ansys_grantami_bomanalytics-2.5.0rc0.tar.gz", hash = "sha256:c5b0891b47d9fd8e5343e4935f7e49b959cdd6defa7bf1196804029ec7d41aa5", size = 886311, upload-time = "2026-10-07T16:17:02.065Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b2/f3/ec8999c35ee47341ba5dccfdbead14d319ece7c2ac4cf823cef0b9f4bb7f/ansys_grantami_bomanalytics-2.5.0.tar.gz", hash = "sha256:7fa2ce6df2353e166793ba8d80fc951b33d78cbb58e5d8d53a213625b5c9bf11", size = 886320, upload-time = "2026-12-03T16:20:02.015Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c7/f3/a401497595d5b22fe49725d0b2de9dd6a601b1628ff40671b01d5e6f6b1c/ansys_grantami_bomanalytics-2.5.0rc0-py3-none-any.whl", hash = "sha256:ad1143f35fc9a82a66e86763e46b9928f0ae20c8a5018d402c7e7806547ab0cc", size = 143137, upload-time = "2026-10-07T16:17:00.44Z" },
+    { url = "https://files.pythonhosted.org/packages/33/4e/fafdb225eb1fdcc43e37c09c46e122299e3f7680e89040cba8832bb619db/ansys_grantami_bomanalytics-2.5.0-py3-none-any.whl", hash = "sha256:cfeac0093da7acbb98ba784488e08b46ca3c61eadb8e1276f734f58ba317e0c3", size = 143324, upload-time = "2026-12-03T16:20:00.471Z" },
 ]
 
 [[package]]
@@ -68,29 +68,29 @@ wheels = [
 
 [[package]]
 name = "ansys-grantami-jobqueue"
-version = "1.4.0rc0"
+version = "1.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ansys-grantami-serverapi-openapi" },
     { name = "ansys-openapi-common" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/54/24/009d938458109bff5bc9db966ef2e8073128a1415e2a899f8ded1d20ca88/ansys_grantami_jobqueue-1.4.0rc0.tar.gz", hash = "sha256:8f99ccedb71ef68f0ca052690b597fe39f5c7e5d7848038d2028e526de0bbb25", size = 284314, upload-time = "2026-10-07T15:01:13.037Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ba/cf/be74e1510141dba482d8d0fc49f23dfb3fe5c183b950d190335c69eb637e/ansys_grantami_jobqueue-1.4.0.tar.gz", hash = "sha256:6b24048f475894030dc7f6a7c335809e4ce6e0ae4c8e27761de4690c0d5aa42c", size = 294225, upload-time = "2026-12-03T16:33:57.823Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/be/3b/de5cdce8cc23b0f5186bf81989629622251d83443582f502183344bdd153/ansys_grantami_jobqueue-1.4.0rc0-py3-none-any.whl", hash = "sha256:25518b296b20f5bdfab7d6eb9bfeae10867bcd1b032b03f1b0cb863dfdd74a83", size = 22836, upload-time = "2026-10-07T15:01:11.709Z" },
+    { url = "https://files.pythonhosted.org/packages/e5/1c/fac5c015c4ba2a1c04b1f5af55839d4547bbe2763b12434309a18c199697/ansys_grantami_jobqueue-1.4.0-py3-none-any.whl", hash = "sha256:5296426958c2b5cc3f722b332ab9d551ef879c0e389f343f9ebb4e8d2013233d", size = 22799, upload-time = "2026-12-03T16:33:56.353Z" },
 ]
 
 [[package]]
 name = "ansys-grantami-recordlists"
-version = "2.2.0rc0"
+version = "2.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ansys-grantami-serverapi-openapi" },
     { name = "ansys-openapi-common" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b6/0b/fc9c350484bd0317cb740ef2df4c2a0a0c6cb664ed46d09aab285bfab9a7/ansys_grantami_recordlists-2.2.0rc0.tar.gz", hash = "sha256:4a26cc736c2c725b4f68dd4de7c81d988ff87de09bc4f6ec96a9a21485dfebf2", size = 137754, upload-time = "2026-10-07T12:55:14.496Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a8/7c/5af489cfb26a294b54566a6e9bbcbb953487a26deca77bf574c0eba7a13b/ansys_grantami_recordlists-2.2.0.tar.gz", hash = "sha256:a223cc30d5c4f8cf2f97361a4379e06542ac72b96f6181b112fae9e8a96382fd", size = 142532, upload-time = "2026-12-03T16:22:47.261Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/53/e3/1441ca76e1b65a40d92b6f233d99dad54970f469d1a74668bad6165b6b64/ansys_grantami_recordlists-2.2.0rc0-py3-none-any.whl", hash = "sha256:43ae5e5343f4014c2f5282d6943c61f693e96ab83784b0b74e864e238e31adcf", size = 24764, upload-time = "2026-10-07T12:55:13.274Z" },
+    { url = "https://files.pythonhosted.org/packages/d0/69/e8d504c71e5bf0590582a1bcf48f153b4c77197b37fb536ecc369ee96ea2/ansys_grantami_recordlists-2.2.0-py3-none-any.whl", hash = "sha256:8667eb587c53cc399a8297724cc90243faceebf6fbf84325585566dbd61b6509", size = 24730, upload-time = "2026-12-03T16:22:45.89Z" },
 ]
 
 [[package]]
@@ -109,16 +109,16 @@ wheels = [
 
 [[package]]
 name = "ansys-grantami-system"
-version = "1.1.0rc0"
+version = "1.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ansys-grantami-serverapi-openapi" },
     { name = "ansys-openapi-common" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/73/2b/ae92b1e84b13c04aee0733528b01adc7a16c59e616fa2770d770cba2e510/ansys_grantami_system-1.1.0rc0.tar.gz", hash = "sha256:41570e2bf274f894211d66d6d26436493b76e534e7f9444b92710564325bd269", size = 180714, upload-time = "2026-10-07T16:16:52.817Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/61/2e/3b32ccf65d13e61032ee38a5858178255014d0d69ce328889183f6c77391/ansys_grantami_system-1.1.0.tar.gz", hash = "sha256:27ef337dac5de568f812e1670cbaa8b05a532f9de15844e0a664c495bf959c50", size = 188416, upload-time = "2026-12-03T16:43:48.978Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1b/e8/d6b4084238a3c2841030baeea94791aec5a481c768db95169b5211ff1b6b/ansys_grantami_system-1.1.0rc0-py3-none-any.whl", hash = "sha256:fa2436d76958364888317f1e7d912809bb56f325dce3d133842f340339ed2398", size = 16938, upload-time = "2026-10-07T16:16:51.621Z" },
+    { url = "https://files.pythonhosted.org/packages/00/db/ec9f75b9a696a5a339df9d80f198e4dbbc33bd9fbd52737e370f5437d8fa/ansys_grantami_system-1.1.0-py3-none-any.whl", hash = "sha256:7ff814555e8bf7b2ffaa3822c95ae6c18332036bd40cc1acc2df11464cdcde83", size = 16902, upload-time = "2026-12-03T16:43:48.042Z" },
 ]
 
 [[package]]
@@ -649,13 +649,13 @@ doc = [
 
 [package.metadata]
 requires-dist = [
-    { name = "ansys-grantami-bomanalytics", specifier = "==2.5.0rc0" },
+    { name = "ansys-grantami-bomanalytics", specifier = "==2.5.0" },
     { name = "ansys-grantami-bomanalytics-openapi", specifier = "==5.1.0" },
     { name = "ansys-grantami-dataflow-extensions", marker = "sys_platform == 'win32'", specifier = "==0.3.1" },
-    { name = "ansys-grantami-jobqueue", specifier = "==1.4.0rc0" },
-    { name = "ansys-grantami-recordlists", specifier = "==2.2.0rc0" },
+    { name = "ansys-grantami-jobqueue", specifier = "==1.4.0" },
+    { name = "ansys-grantami-recordlists", specifier = "==2.2.0" },
     { name = "ansys-grantami-serverapi-openapi", specifier = "==6.0.0" },
-    { name = "ansys-grantami-system", specifier = "==1.1.0rc0" },
+    { name = "ansys-grantami-system", specifier = "==1.1.0" },
 ]
 
 [package.metadata.requires-dev]
